@@ -329,3 +329,12 @@ hr.rule{ border:none; border-top:1px solid var(--paper-line); margin:2.5rem 0; }
 .mobile-drawer .close{ background:none; border:1px solid var(--ink-line); color:#fff; border-radius:6px; padding:.5rem .8rem; margin-bottom:1rem; }
 
 section[id]{ scroll-margin-top:80px; }
+
+/* ---------- Cartões de situação (home) ---------- */
+.situacao-card{ background:#12151d; border:1px solid rgba(255,255,255,.08); border-radius:var(--radius-lg); padding:1.6rem; display:flex; flex-direction:column; gap:.85rem; text-decoration:none; color:#fff; transition:.25s; }
+.situacao-card:hover{ border-color:var(--bronze); transform:translateY(-3px); }
+.situacao-card .stamp{ align-self:flex-start; transform:none; background:transparent; color:#d9c199; border-color:rgba(217,193,153,.5); }
+.situacao-card h3{ font-size:1.02rem; font-weight:700; color:#fff; line-height:1.35; }
+.situacao-card .situacao-desc{ font-size:.85rem; color:#8b92a0; flex-grow:1; }
+.situacao-card .situacao-preco{ font-family:var(--font-display); font-size:1.5rem; font-weight:600; color:#fff; }
+.situacao-card .go{ font-size:.78rem; font-weight:700; color:#d9c199; }
