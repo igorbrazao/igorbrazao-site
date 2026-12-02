@@ -346,3 +346,12 @@ section[id]{ scroll-margin-top:80px; }
 
 /* ---------- Botão do WhatsApp acima do aviso de cookies ---------- */
 body:has(.ib-cookies) .wa-float{ bottom:8.5rem; }
+
+/* ---------- Cartões escuros da home ---------- */
+.card-escuro{ background:#12151d; border-color:rgba(255,255,255,.08); }
+.card-escuro:hover{ border-color:var(--bronze); }
+.card-escuro h3{ color:#fff; }
+.card-escuro p{ color:#8b92a0; }
+.card-escuro li{ color:#cbd2de; }
+.card-escuro .stamp{ align-self:flex-start; transform:none; background:transparent; color:#d9c199; border-color:rgba(217,193,153,.5); }
+.card-escuro .go{ color:#d9c199; }
