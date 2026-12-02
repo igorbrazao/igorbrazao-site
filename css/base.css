@@ -401,3 +401,16 @@ body:has(.ib-cookies) .wa-float{ bottom:8.5rem; }
 @media (max-width:860px){
   .pc-dor-grid,.pc-prova,.pc-linha{ grid-template-columns:1fr; }
 }
+
+/* ---------- Lista expansível de serviços (hub de valuation) ---------- */
+.svc-lista{ display:grid; gap:.8rem; }
+.svc-item{ background:#fff; border:1px solid #ddd2b7; border-radius:10px; overflow:hidden; }
+.svc-item[open]{ border-color:#b08d57; }
+.svc-item summary{ list-style:none; cursor:pointer; display:flex; justify-content:space-between; align-items:center; gap:1rem; padding:1.1rem 1.4rem; font-weight:700; color:#262320; }
+.svc-item summary::-webkit-details-marker{ display:none; }
+.svc-item summary::after{ content:'+'; font-size:1.3rem; line-height:1; color:#8a6d3f; }
+.svc-item[open] summary::after{ content:'–'; }
+.svc-preco{ font-weight:600; font-size:.82rem; color:#8a6d3f; white-space:nowrap; }
+.svc-corpo{ padding:0 1.4rem 1.3rem; color:#6b6351; font-size:.92rem; display:grid; gap:.6rem; }
+.svc-corpo a{ color:#8a6d3f; font-weight:700; text-decoration:none; font-size:.85rem; }
+@media (max-width:600px){ .svc-item summary{ flex-direction:column; align-items:flex-start; gap:.3rem; } }
