@@ -368,3 +368,36 @@ body:has(.ib-cookies) .wa-float{ bottom:8.5rem; }
 .quem-lista{ list-style:none; display:grid; gap:.5rem; }
 .quem-lista li{ color:#cbd2de; }
 .quem-lista li::before{ content:'— '; color:#d9c199; }
+
+/* ---------- Seções persuasivas da home (alternativa A) ---------- */
+.pc-escuro{ background:#0a0c10; color:#fff; border-radius:12px; padding:2.4rem; }
+.pc-kicker{ font-family:var(--font-mono); font-size:.72rem; letter-spacing:.12em; text-transform:uppercase; color:#d9c199; margin-bottom:.8rem; }
+.pc-titulo{ font-family:var(--font-display); font-weight:500; font-size:2rem; line-height:1.2; color:#fff; margin-bottom:1.8rem; max-width:760px; }
+.pc-dor-grid{ display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:1.2rem; }
+.pc-dor{ border-top:1px solid #d9c199; padding-top:1rem; }
+.pc-medo{ font-size:.78rem; color:#8b92a0; text-decoration:line-through; margin-bottom:.4rem; }
+.pc-dor h3{ font-family:var(--font-display); font-size:1.45rem; font-weight:600; color:#fff; line-height:1.2; margin-bottom:.5rem; }
+.pc-dor p{ font-size:.86rem; color:#cbd2de; }
+.pc-resp{ color:#d9c199; font-weight:700; }
+.pc-cta-linha{ margin-top:2rem; display:flex; flex-wrap:wrap; gap:.8rem; align-items:center; justify-content:space-between; border-top:1px solid rgba(255,255,255,.08); padding-top:1.5rem; }
+.pc-cta-linha p{ color:#cbd2de; font-size:.92rem; max-width:520px; }
+.pc-cta-linha strong{ color:#fff; }
+.pc-linhas{ display:grid; gap:.8rem; }
+.pc-linha{ display:grid; grid-template-columns:1.1fr 1.4fr 170px 170px; gap:1.2rem; align-items:center; background:#fff; border:1px solid #ddd2b7; border-radius:10px; padding:1.2rem 1.4rem; }
+.pc-qual{ font-size:.8rem; color:#6b6351; }
+.pc-qual strong{ display:block; color:#262320; font-size:.98rem; margin-bottom:.2rem; }
+.pc-gatilho{ font-size:.86rem; color:#262320; }
+.pc-gatilho em{ font-style:normal; color:#8a6d3f; font-weight:700; }
+.pc-valor{ font-size:.8rem; color:#6b6351; }
+.pc-valor b{ display:block; font-family:var(--font-display); font-size:1.5rem; font-weight:600; color:#262320; }
+.pc-btn{ font-size:.8rem; padding:.65rem .9rem; text-align:center; }
+.pc-prova{ display:grid; grid-template-columns:1fr 1fr; gap:2.4rem; align-items:center; }
+.pc-lead{ color:#cbd2de; font-size:.95rem; margin-top:.9rem; }
+.pc-botoes{ margin-top:1.6rem; display:flex; gap:.7rem; flex-wrap:wrap; }
+.pc-numeros{ display:grid; grid-template-columns:1fr 1fr; gap:1rem; }
+.pc-num{ border:1px solid rgba(255,255,255,.08); border-radius:10px; padding:1.2rem; }
+.pc-num b{ display:block; font-family:var(--font-display); font-size:2.2rem; font-weight:600; color:#d9c199; line-height:1; }
+.pc-num span{ font-size:.8rem; color:#8b92a0; }
+@media (max-width:860px){
+  .pc-dor-grid,.pc-prova,.pc-linha{ grid-template-columns:1fr; }
+}
