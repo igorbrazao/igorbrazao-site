@@ -36,6 +36,18 @@
 .artigo-card p{ color:#3a352e; font-size:.96rem; line-height:1.65; margin:0; }
 .artigo-card .ler{ display:inline-block; margin-top:.9rem; font-family:var(--font-mono); font-size:.72rem; letter-spacing:.06em; text-transform:uppercase; color:var(--bronze-dark); }
 .artigos-empty{ color:var(--muted-on-paper); font-style:italic; }
+.art-destaque{ background:var(--paper-2); padding:2.6rem 0 0; }
+.art-destaque .destaque-card{ display:block; text-decoration:none; background:#fff; border:1px solid var(--paper-line); border-radius:var(--radius-lg); padding:2rem; max-width:860px; margin:0 auto; transition:border-color .2s, transform .2s; }
+.art-destaque .destaque-card:hover{ border-color:var(--bronze); transform:translateY(-2px); }
+.art-destaque .selo{ display:inline-block; font-family:var(--font-mono); font-size:.64rem; letter-spacing:.1em; text-transform:uppercase; color:var(--bronze-dark); border:1px solid var(--bronze); border-radius:4px; padding:.2rem .5rem; }
+.art-destaque h2{ font-family:var(--font-display); font-size:1.9rem; font-weight:600; color:var(--ink-on-paper); margin:.7rem 0 .5rem; line-height:1.2; }
+.art-destaque p{ color:#3a352e; font-size:.96rem; line-height:1.65; margin:0; }
+.art-destaque .ler{ display:inline-block; margin-top:.9rem; font-family:var(--font-mono); font-size:.72rem; letter-spacing:.06em; text-transform:uppercase; color:var(--bronze-dark); }
+.filtros-artigos{ display:flex; flex-wrap:wrap; gap:.5rem; margin-bottom:1.8rem; }
+.filtros-artigos button{ font:inherit; font-size:.78rem; font-weight:700; padding:.45rem .9rem; border-radius:999px; border:1px solid var(--paper-line); background:#fff; color:var(--ink-on-paper); cursor:pointer; }
+.filtros-artigos button.on{ background:var(--ink); color:#fff; border-color:var(--ink); }
+.artigo-card[hidden]{ display:none; }
+
 </style>
 </head>
 <body>
@@ -86,82 +98,90 @@
   </div>
 </section>
 
+<section class="art-destaque">
+  <div class="container">
+    <a href="artigo-apuracao-de-haveres.html" class="destaque-card">
+      <span class="selo">Publicação da semana</span>
+      <h2>Quanto vale a quota do sócio que sai? Entenda a apuração de haveres</h2>
+      <p>Saída, exclusão ou falecimento de sócio: como se calcula a quota, o que muda o resultado (critério, data-base e bens) e o que um laudo precisa mostrar.</p>
+      <span class="ler">Ler artigo →</span>
+    </a>
+  </div>
+</section>
+
 <main class="artigos-list">
+  <div class="filtros-artigos" role="group" aria-label="Filtrar artigos por tema">
+    <button class="on" data-filtro="todos">Todos</button>
+    <button data-filtro="calculo">Cálculo judicial</button>
+    <button data-filtro="revisional">Revisional bancária</button>
+    <button data-filtro="dissolucao">Dissolução societária</button>
+    <button data-filtro="recuperacao">Recuperação judicial</button>
+    <button data-filtro="administracao">Administração judicial</button>
+  </div>
 
-  <p style="font-family:var(--font-mono);font-size:.7rem;letter-spacing:.1em;text-transform:uppercase;color:var(--bronze-dark);margin:0 0 1rem;">Dissolução societária</p>
 
-  <a href="artigo-apuracao-de-haveres.html" class="artigo-card">
-    <span class="cat">Dissolução societária · Apuração de haveres</span>
-    <h2>Quanto vale a quota do sócio que sai? Entenda a apuração de haveres</h2>
-    <p>Saída, exclusão ou falecimento de sócio: como se calcula a quota, o que muda o resultado (critério, data-base e bens) e o que um laudo precisa mostrar.</p>
-    <span class="ler">Ler artigo →</span>
-  </a>
 
-  <p style="font-family:var(--font-mono);font-size:.7rem;letter-spacing:.1em;text-transform:uppercase;color:var(--bronze-dark);margin:0 0 1rem;">Cálculo &amp; revisão bancária</p>
 
-  <a href="assistente-tecnico-acao-revisional.html" class="artigo-card">
+  <a href="assistente-tecnico-acao-revisional.html" class="artigo-card" data-tema="revisional">
     <span class="cat">Revisional · Assistência técnica</span>
     <h2>Assistente técnico em ação revisional bancária: quando e por que contratar</h2>
     <p>A tese é do advogado; o número que a sustenta é de outra natureza. O papel do assistente técnico, o prazo do art. 465 do CPC e o que a jurisprudência do STJ exige como prova.</p>
     <span class="ler">Ler artigo →</span>
   </a>
 
-  <a href="metodologia-juros-abusivos-contrato-bancario.html" class="artigo-card">
+  <a href="metodologia-juros-abusivos-contrato-bancario.html" class="artigo-card" data-tema="revisional">
     <span class="cat">Revisional · Metodologia</span>
     <h2>Como identificar juros abusivos em contrato bancário: a metodologia técnica</h2>
     <p>"Juros abusivos" é uma alegação comum e uma prova rara. O critério comparativo com a taxa média do BACEN, a análise de capitalização e encargos, e o que o STJ efetivamente exige.</p>
     <span class="ler">Ler artigo →</span>
   </a>
 
-  <a href="quesitos-pericia-revisao-contrato-bancario.html" class="artigo-card">
+  <a href="quesitos-pericia-revisao-contrato-bancario.html" class="artigo-card" data-tema="revisional">
     <span class="cat">Revisional · Guia para advogados</span>
     <h2>Quesitos para perícia de revisão de contrato bancário: guia para advogados</h2>
     <p>A perícia responde ao que se pergunta. Os eixos que um bom conjunto de quesitos deve cobrir — taxa, capitalização, amortização e encargos — para direcionar o perito à tese.</p>
     <span class="ler">Ler artigo →</span>
   </a>
 
-  <p style="font-family:var(--font-mono);font-size:.7rem;letter-spacing:.1em;text-transform:uppercase;color:var(--bronze-dark);margin:2.4rem 0 1rem;">Liquidação &amp; execução</p>
 
-  <a href="erros-calculo-liquidacao-sentenca.html" class="artigo-card">
+  <a href="erros-calculo-liquidacao-sentenca.html" class="artigo-card" data-tema="calculo">
     <span class="cat">Liquidação de Sentença</span>
     <h2>Cálculo de liquidação de sentença: erros comuns que geram impugnação</h2>
     <p>Um índice trocado, um marco temporal errado, e o valor final se distancia do que foi decidido. Os erros mais frequentes na liquidação e como cada um abre caminho para impugnação.</p>
     <span class="ler">Ler artigo →</span>
   </a>
 
-  <a href="parecer-tecnico-embargos-execucao.html" class="artigo-card">
+  <a href="parecer-tecnico-embargos-execucao.html" class="artigo-card" data-tema="calculo">
     <span class="cat">Cálculo Judicial · Execução</span>
     <h2>Parecer técnico em embargos à execução: como contestar o valor cobrado</h2>
     <p>Quando o valor executado parece inflado, a defesa se faz com cálculo, não com alegação. Como o parecer técnico refaz a conta, aponta o excesso e serve como prova — mesmo após o prazo de assistente técnico.</p>
     <span class="ler">Ler artigo →</span>
   </a>
 
-  <a href="lei-14905-2024-calculos-judiciais.html" class="artigo-card">
+  <a href="lei-14905-2024-calculos-judiciais.html" class="artigo-card" data-tema="calculo">
     <span class="cat">Atualização legislativa</span>
     <h2>Lei 14.905/2024: o que mudou nos cálculos judiciais</h2>
     <p>IPCA para correção, taxa legal (Selic menos IPCA) para juros, vigência em 30/08/2024 e a regra de transição que divide o cálculo em dois regimes — e que mais gera impugnação.</p>
     <span class="ler">Ler artigo →</span>
   </a>
 
-  <p style="font-family:var(--font-mono);font-size:.7rem;letter-spacing:.1em;text-transform:uppercase;color:var(--bronze-dark);margin:2.4rem 0 1rem;">Recuperação judicial</p>
 
-  <a href="plano-recuperacao-judicial-aprovacao-credores.html" class="artigo-card">
+  <a href="plano-recuperacao-judicial-aprovacao-credores.html" class="artigo-card" data-tema="recuperacao">
     <span class="cat">Recuperação Judicial · Reestruturação</span>
     <h2>Plano de recuperação judicial: o que faz um plano ser aprovado pelos credores</h2>
     <p>A maioria dos planos que fracassam não fracassa por falta de direito, mas por falta de números que convençam. Os requisitos do art. 53, a viabilidade econômica e a calibragem que reduz objeções na assembleia.</p>
     <span class="ler">Ler artigo →</span>
   </a>
 
-  <a href="administrador-judicial-recuperacao-papel.html" class="artigo-card">
+  <a href="administrador-judicial-recuperacao-papel.html" class="artigo-card" data-tema="administracao">
     <span class="cat">Recuperação Judicial · Administração</span>
     <h2>Administrador judicial na recuperação: o papel na prática</h2>
     <p>Fiscalizar, verificar créditos, relatar ao juízo e presidir a assembleia — o que o administrador judicial faz e o que não faz, e por que a competência econômico-financeira importa.</p>
     <span class="ler">Ler artigo →</span>
   </a>
 
-  <p style="font-family:var(--font-mono);font-size:.7rem;letter-spacing:.1em;text-transform:uppercase;color:var(--bronze-dark);margin:2.4rem 0 1rem;">Societário &amp; valuation</p>
 
-  <a href="valuation-dissolucao-societaria.html" class="artigo-card">
+  <a href="valuation-dissolucao-societaria.html" class="artigo-card" data-tema="dissolucao">
     <span class="cat">Valuation · Societário</span>
     <h2>Apuração de haveres na saída de sócio: como se calcula o valor justo</h2>
     <p>Quando um sócio sai, quanto vale a sua parte? Raramente o capital social. O balanço de determinação, a avaliação a valor de mercado, o intangível e a data-base que muda todo o resultado.</p>
@@ -209,5 +229,20 @@
   </div>
 </footer>
 <script src="js/lead.js"></script>
+<script>
+(function(){
+  var botoes = document.querySelectorAll('.filtros-artigos button');
+  var cards = document.querySelectorAll('.artigo-card[data-tema]');
+  botoes.forEach(function(b){
+    b.addEventListener('click', function(){
+      var f = b.getAttribute('data-filtro');
+      botoes.forEach(function(x){ x.classList.toggle('on', x === b); });
+      cards.forEach(function(c){
+        c.hidden = !(f === 'todos' || c.getAttribute('data-tema') === f);
+      });
+    });
+  });
+})();
+</script>
 </body>
 </html>
