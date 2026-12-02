@@ -340,6 +340,9 @@ section[id]{ scroll-margin-top:80px; }
 .situacao-card .go{ font-size:.78rem; font-weight:700; color:#d9c199; }
 
 /* ---------- Hero da home: texto alinhado à largura da página ---------- */
-.hero-home .hero-inner{ max-width:none; }
+.hero-home .hero-inner{ max-width:var(--max); }
 .hero-home h1{ max-width:980px; }
 .hero-home .lead{ max-width:680px; }
+
+/* ---------- Botão do WhatsApp acima do aviso de cookies ---------- */
+body:has(.ib-cookies) .wa-float{ bottom:8.5rem; }
