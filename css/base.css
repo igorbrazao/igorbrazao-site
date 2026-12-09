@@ -414,3 +414,13 @@ body:has(.ib-cookies) .wa-float{ bottom:8.5rem; }
 .svc-corpo{ padding:0 1.4rem 1.3rem; color:#6b6351; font-size:.92rem; display:grid; gap:.6rem; }
 .svc-corpo a{ color:#8a6d3f; font-weight:700; text-decoration:none; font-size:.85rem; }
 @media (max-width:600px){ .svc-item summary{ flex-direction:column; align-items:flex-start; gap:.3rem; } }
+
+/* Blocos claros (fundo de papel): textos escuros, sem o estilo dos blocos escuros */
+.claro .pc-medo{ color:#8a6d3f; text-decoration:none; font-weight:700; letter-spacing:.06em; text-transform:uppercase; font-size:.72rem; }
+.claro .pc-dor h3{ color:#221f1d; }
+.claro .pc-dor p{ color:#4a4339; }
+.claro .pc-dor{ border-top:1px solid #d9c199; }
+.claro.pc-cta-linha{ border-top:1px solid #d9c199; }
+.claro.pc-cta-linha p{ color:#4a4339; }
+.claro.pc-cta-linha strong{ color:#221f1d; }
+.claro.pc-cta-linha .btn-ghost{ color:#8a6d3f; border:1px solid #8a6d3f; background:transparent; }
