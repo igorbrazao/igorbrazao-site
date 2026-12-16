@@ -1,15 +1,15 @@
 {
-  "atualizadoEm": "2026-10-15T16:03:15.491Z",
+  "atualizadoEm": "2026-12-16T05:26:44.555Z",
   "indices": {
     "selicMeta": {
       "valor": 13.75,
       "valorFormatado": "13,75% a.a.",
-      "referencia": "04/11/2026"
+      "referencia": "27/01/2027"
     },
     "trMensal": {
-      "valor": 0.1695,
-      "valorFormatado": "0,1695%",
-      "referencia": "14/10/2026"
+      "valor": 0.169,
+      "valorFormatado": "0,1690%",
+      "referencia": "14/12/2026"
     },
     "ipcaEAcumulado12m": {
       "valor": 4.47180599459005,
@@ -17,9 +17,9 @@
       "referencia": "01/09/2026"
     },
     "inpcAcumulado12m": {
-      "valor": 4.293633136732078,
-      "valorFormatado": "4,29%",
-      "referencia": "01/09/2026"
+      "valor": 4.888681105419868,
+      "valorFormatado": "4,89%",
+      "referencia": "01/11/2026"
     }
   }
 }
